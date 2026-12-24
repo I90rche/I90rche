@@ -30,7 +30,7 @@ I came to development from healthcare — over two years as a medical coder befo
 
 ## 🧭 Selected work
 
-17 live sites and platforms — dealership sites, hotels and restaurants, booking systems and an all-in-one business suite. Every one of these is in production.
+17 sites and platforms — dealership sites, hotels and restaurants, booking systems and an all-in-one business suite.
 
 | Project | What it is | Built with | Where |
 |---|---|---|---|
@@ -53,7 +53,7 @@ I came to development from healthcare — over two years as a medical coder befo
 | **[TikTak Audio](https://tiktakaudio.com/)** | Voice-over studio for film and advertising, with a searchable voice bank spanning seven Balkan languages. | Laravel · Livewire · PHP · Tailwind CSS | at KIMISUITE |
 | **[Autohaus Schaeben](https://www.autohaus-schaeben.de/)** | Dealership site for a family firm trading since 1970, with shortlisting and side-by-side comparison. | PHP · Vue.js · Laravel · Inertia.js · MySQL | at KIMISUITE |
 | **[Andre Autohaus](https://autohaus-andre.de/)** | One design holding three brand identities — Peugeot, Spoticar and Euro Repar — for a dealer that also runs a filling station. | PHP · Vue.js · Laravel · Inertia.js · MySQL | at KIMISUITE |
-| **[Hotel and Restaurant Elitte](https://elitte.mk/)** | Hotel, restaurant and games arcade in Kavadarci, with room availability and reservations. | PHP · Tailwind CSS | at KIMISUITE |
+| **Hotel and Restaurant Elitte** | Hotel, restaurant and games arcade in Kavadarci, with room availability and reservations. | PHP · Tailwind CSS | at KIMISUITE |
 | **[EcoCamp](https://ecocamp.mk/)** | Bungalow camp on Lake Mladost — multilingual, with an events calendar and bungalow and table reservations. | PHP · Laravel · Vue.js · Inertia.js · Tailwind CSS | at KIMISUITE |
 | **[Lakeview Apartments](https://lakeview.mk/)** | Multilingual site for lakeside apartments, with availability and reservations. | PHP · Laravel · Vue.js · Inertia.js · Tailwind CSS | at KIMISUITE |
 | **[Kraus Autohaus](https://www.autokraus-fuerth.de/)** | Campaign-led site for a Renault and Dacia centre, carrying live leasing offers with their legal small print. | PHP · Tailwind CSS | at KIMISUITE |
